@@ -7,7 +7,9 @@ authors = [
     { name = "morioka-ta", email = "b2233tm@aiit.ac.jp" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "flet>=1.1.4",
+]
 
 [project.scripts]
 dsprog2 = "dsprog2:main"
